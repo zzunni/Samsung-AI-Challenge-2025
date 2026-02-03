@@ -1,0 +1,21 @@
+{
+    "rules": [
+      "Generate complete, working code",
+      "Include proper imports and dependencies", 
+      "Add error handling and logging",
+      "Follow the project's architecture patterns",
+      "Use the established naming conventions"
+    ],
+    "context": [
+      "This is an A2A + MCP hybrid system",
+      "Agents communicate via websockets",
+      "MCP clients handle external integrations",
+      "Target: Samsung AI Challenge 2025"
+    ],
+    "preferences": {
+      "language": "python",
+      "framework": "asyncio + torch",
+      "style": "functional with classes",
+      "testing": "pytest"
+    }
+  }

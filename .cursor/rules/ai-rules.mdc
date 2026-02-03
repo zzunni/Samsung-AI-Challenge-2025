@@ -1,0 +1,47 @@
+---
+alwaysApply: true
+---
+
+<!-- .cursor/ai_rules.md -->
+# AI Assistant Rules for A2A + MCP Project
+
+## Context
+This is a hybrid A2A + MCP system for SEM depth prediction.
+
+## Code Generation Rules
+1. Always implement async/await patterns for Agent communication
+2. Use proper type hints and error handling
+3. Follow the established Agent architecture
+4. Implement MCP client interfaces correctly
+5. Add comprehensive logging for debugging
+
+## Architecture Patterns
+- Agents communicate via A2A protocol
+- External tools accessed via MCP clients  
+- Configuration driven design
+- Modular and testable components
+
+## File Templates
+When creating new Agents, follow the HybridAgent base class pattern.
+When adding MCP clients, implement BaseMCPClient interface.<!-- .cursor/ai_rules.md -->
+# AI Assistant Rules for A2A + MCP Project
+
+## Context
+This is a hybrid A2A + MCP system for SEM depth prediction.
+
+## Code Generation Rules
+1. Always implement async/await patterns for Agent communication
+2. Use proper type hints and error handling
+3. Follow the established Agent architecture
+4. Implement MCP client interfaces correctly
+5. Add comprehensive logging for debugging
+
+## Architecture Patterns
+- Agents communicate via A2A protocol
+- External tools accessed via MCP clients  
+- Configuration driven design
+- Modular and testable components
+
+## File Templates
+When creating new Agents, follow the HybridAgent base class pattern.
+When adding MCP clients, implement BaseMCPClient interface.

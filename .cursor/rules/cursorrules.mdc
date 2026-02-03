@@ -1,0 +1,81 @@
+---
+alwaysApply: true
+---
+
+// .cursorrules
+{
+  // 코딩 스타일 규칙
+  "style": {
+    "language": "python",
+    "framework": "pytorch",
+    "naming_convention": "snake_case",
+    "max_line_length": 88,
+    "import_style": "absolute"
+  },
+  
+  // 프로젝트 특화 규칙
+  "project_rules": [
+    "Always use type hints in Python functions",
+    "Use async/await for all I/O operations", 
+    "Follow the Agent-based architecture pattern",
+    "Implement proper error handling with try/catch",
+    "Use dataclasses for structured data",
+    "Add docstrings for all public methods"
+  ],
+  
+  // A2A + MCP 특화 규칙
+  "architecture_rules": [
+    "Each Agent must inherit from HybridAgent base class",
+    "Use A2AMessage for inter-agent communication",
+    "All MCP clients must implement BaseMCPClient interface",
+    "Handle MCP connection failures gracefully",
+    "Use correlation_id for message tracking"
+  ],
+  
+  // 파일 구조 규칙
+  "file_organization": {
+    "agents/": "Independent agent implementations",
+    "a2a/": "A2A protocol and networking",
+    "mcp/": "MCP client implementations", 
+    "config/": "Configuration files",
+    "tests/": "Test files"
+  }
+}// .cursorrules
+{
+  // 코딩 스타일 규칙
+  "style": {
+    "language": "python",
+    "framework": "pytorch",
+    "naming_convention": "snake_case",
+    "max_line_length": 88,
+    "import_style": "absolute"
+  },
+  
+  // 프로젝트 특화 규칙
+  "project_rules": [
+    "Always use type hints in Python functions",
+    "Use async/await for all I/O operations", 
+    "Follow the Agent-based architecture pattern",
+    "Implement proper error handling with try/catch",
+    "Use dataclasses for structured data",
+    "Add docstrings for all public methods"
+  ],
+  
+  // A2A + MCP 특화 규칙
+  "architecture_rules": [
+    "Each Agent must inherit from HybridAgent base class",
+    "Use A2AMessage for inter-agent communication",
+    "All MCP clients must implement BaseMCPClient interface",
+    "Handle MCP connection failures gracefully",
+    "Use correlation_id for message tracking"
+  ],
+  
+  // 파일 구조 규칙
+  "file_organization": {
+    "agents/": "Independent agent implementations",
+    "a2a/": "A2A protocol and networking",
+    "mcp/": "MCP client implementations", 
+    "config/": "Configuration files",
+    "tests/": "Test files"
+  }
+}
